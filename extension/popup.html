@@ -13,7 +13,10 @@
       width: 380px;
       min-height: 520px;
       font-family: 'Inter', system-ui, sans-serif;
-      background: #0A0A0F;
+      background-color: #090306;
+      background-image:
+        radial-gradient(ellipse 90% 60% at 15% -10%, rgba(236, 72, 153, 0.22) 0%, transparent 60%),
+        radial-gradient(ellipse 75% 55% at 90% 100%, rgba(192, 132, 252, 0.16) 0%, transparent 60%);
       color: #F8FAFC;
       overflow-x: hidden;
     }
@@ -163,11 +166,14 @@
 
     /* Domain info */
     .domain-info {
-      background: rgba(18,18,26,0.8);
-      border: 1px solid var(--border);
+      background: rgba(24, 14, 24, 0.64);
+      backdrop-filter: blur(18px) saturate(1.5);
+      -webkit-backdrop-filter: blur(18px) saturate(1.5);
+      border: 1px solid rgba(244, 114, 182, 0.22);
       border-radius: 12px;
       padding: 12px;
       margin-bottom: 12px;
+      box-shadow: 0 10px 26px -12px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
     .domain-name {
       font-family: 'JetBrains Mono', monospace;
@@ -192,8 +198,10 @@
       padding: 10px 12px;
       border-radius: 10px;
       margin-bottom: 6px;
-      background: rgba(18,18,26,0.5);
-      border: 1px solid transparent;
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.07);
       transition: all 0.2s ease;
       font-size: 13px;
     }
@@ -216,11 +224,14 @@
 
     /* AI Explanation */
     .ai-section {
-      background: rgba(236,72,153,0.05);
-      border: 1px solid rgba(236,72,153,0.15);
+      background: rgba(236, 72, 153, 0.07);
+      backdrop-filter: blur(16px) saturate(1.45);
+      -webkit-backdrop-filter: blur(16px) saturate(1.45);
+      border: 1px solid rgba(244, 114, 182, 0.24);
       border-radius: 12px;
       padding: 14px;
       margin-bottom: 16px;
+      box-shadow: 0 10px 26px -12px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
     .ai-header {
       display: flex;
